@@ -1,0 +1,12 @@
+{
+    "Core": true,
+    "Test": true,
+    "Accounting": true,
+    "Finance": true,
+    "HRM": true,
+    "Inventory": true,
+    "Purchase": true,
+    "Reports": true,
+    "Sales": true,
+    "Audit": true
+}
